@@ -1,0 +1,2 @@
+Welcome to the KELOMPOK-5-RPL---PROJEK-BESAR wiki!
+Kami dari kelompok lima (5) dalam projek besar RPL kali ini, ijinkan kami untuk merangkai dan mengimplementasikan sistem surat menyurat di dalam Lembaga Pengadilan Agama. Projek ini dapat terlaksana atas bimbimngan dari Ibu Sari Widya selaku Dosen Pembimbing Mata Kuliah RPL, kemudian ada Mas Anas Faishal selaku Asisten Dosen Praktikum RPL yang telah membantu kami dalam penyelesaian projek ini, kami mengucapkan terimakasih dan mohon maaf atas segala kekeliruan yang ada. Sekian, Terimakasih.
